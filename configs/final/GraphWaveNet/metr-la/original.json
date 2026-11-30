@@ -1,0 +1,26 @@
+{
+  "dataset": "metr-la",
+  "backbone": null,
+  "model": "GraphWaveNet",
+  "seeds": [
+    42,
+    123,
+    456
+  ],
+  "device": "cuda",
+  "history": 12,
+  "horizon": 12,
+  "batch_size": 32,
+  "epochs": 40,
+  "selection_metric": "val_mae",
+  "model_parameters": {
+    "graph_mode": "predefined",
+    "hidden_dim": 32,
+    "blocks": 4,
+    "layers": 2,
+    "kernel_size": 2,
+    "diffusion_order": 2,
+    "dropout": 0.3
+  },
+  "output_root": "../../../../outputs/forecasting_final/v1"
+}

@@ -1,0 +1,27 @@
+{
+  "version": "v1",
+  "dataset": "metr-la",
+  "model": "DCRNN",
+  "seeds": [
+    42,
+    123,
+    456
+  ],
+  "epochs": 40,
+  "selection": {
+    "disparity_filter": "../../../../outputs/sweeps/screening/DCRNN/metr-la/disparity-filter/selection.json",
+    "noise_corrected": "../../../../outputs/sweeps/screening/DCRNN/metr-la/noise-corrected/selection.json"
+  },
+  "conditions": {
+    "original": null,
+    "disparity_filter": "disp_fil/a0.77",
+    "noise_corrected": "nois_corr/d4.00"
+  },
+  "comparison": {
+    "node_rule": "joint_method_intersection",
+    "common_node_ids_source": "selection.json:comparison.common_node_ids",
+    "common_num_nodes": 203,
+    "original_num_nodes": 207
+  },
+  "output_root": "../../../../outputs/forecasting_final/v1"
+}

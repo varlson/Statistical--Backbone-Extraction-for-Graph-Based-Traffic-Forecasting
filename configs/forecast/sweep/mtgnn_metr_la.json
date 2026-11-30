@@ -1,0 +1,24 @@
+{
+  "dataset": "metr-la",
+  "backbone": null,
+  "model": "MTGNN",
+  "seeds": [42, 123, 456],
+  "device": "cuda",
+  "history": 12,
+  "horizon": 12,
+  "batch_size": 32,
+  "epochs": 40,
+  "selection_metric": "val_mae",
+  "model_parameters": {
+    "graph_mode": "predefined",
+    "gcn_depth": 2,
+    "layers": 3,
+    "dropout": 0.3,
+    "dilation_exponential": 1,
+    "conv_channels": 32,
+    "residual_channels": 32,
+    "skip_channels": 64,
+    "end_channels": 128,
+    "propalpha": 0.05
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "dataset": "pems-bay",
+  "backbone": "disp_fil/a0.69",
+  "model": "ASTGCN-r",
+  "seeds": [
+    42,
+    123,
+    456
+  ],
+  "device": "cuda",
+  "history": 12,
+  "horizon": 12,
+  "batch_size": 32,
+  "epochs": 40,
+  "selection_metric": "val_mae",
+  "model_parameters": {
+    "graph_mode": "predefined",
+    "blocks": 2,
+    "chebyshev_order": 3,
+    "spatial_channels": 64,
+    "temporal_channels": 64
+  },
+  "output_root": "../../../../outputs/forecasting_final/v1"
+}

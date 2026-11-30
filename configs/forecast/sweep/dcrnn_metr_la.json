@@ -1,0 +1,17 @@
+{
+  "dataset": "metr-la",
+  "backbone": null,
+  "model": "DCRNN",
+  "seeds": [42, 123, 456],
+  "device": "cuda",
+  "history": 12,
+  "horizon": 12,
+  "batch_size": 32,
+  "epochs": 40,
+  "selection_metric": "val_mae",
+  "model_parameters": {
+    "hidden_dim": 64,
+    "num_layers": 2,
+    "max_diffusion_step": 2
+  }
+}
